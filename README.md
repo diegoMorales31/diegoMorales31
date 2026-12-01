@@ -63,7 +63,7 @@ I’ve worked with technologies such as **JavaScript (Vue.js & React), C# (.NET)
 
 ## Deploy
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,vercel" />
+  <img src="https://skillicons.dev/icons?i=docker,vercel,cloudflare" />
 </p>
 
 
