@@ -1,12 +1,10 @@
-<p align="center">
-  <img src="https://github.com/diegoMorales31/diegoMorales31/blob/main/diegoMorales31.png" alt="Banner of a developer sitting in front of a desk" width="720" />
-</p>
-
-<h1 align="center">Diego Morales</h1>
 <img src="https://komarev.com/ghpvc/?username=diegoMorales31&color=E63946&style=for-the-badge" alt="Profile views" />
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&pause=1000&color=E63946&center=true&vCenter=true&width=435&lines=Welcome+to+my+github+profile!!!" alt="Welcome to my github profile!!!" /></a>
+</p>
+<p align="center">
+  <img src="https://github.com/diegoMorales31/diegoMorales31/blob/main/diegoMorales31.png" alt="Banner of a developer sitting in front of a desk" width="720" />
 </p>
 
 <p align="center">
