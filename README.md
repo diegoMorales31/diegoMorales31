@@ -24,12 +24,11 @@ I’ve worked with technologies such as **JavaScript (Vue.js & React), C# (.NET)
 <p align="center">
   <a href="mailto:dmorgal31@gmail.com" title="Email me!">
     <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
-  </a>
+  </a> 
   <a href="https://www.linkedin.com/in/diego-javier-morales-galindo-a67652379" title="Connect on LinkedIn!">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
 </p>
-
 
 
 # 🛠️ **Languages and Tools**
@@ -65,6 +64,8 @@ I’ve worked with technologies such as **JavaScript (Vue.js & React), C# (.NET)
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,vercel,cloudflare" />
 </p>
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=diegoMorales31&hide_progress=true&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=diegoMorales31&hide_progress=true&langs_count=4&theme=dark_github)
 
 
 # ⏱ Khronos
@@ -264,15 +265,18 @@ The platform allows technician to **manage accounts, generate dynamic PDF report
 The project is deployed on **Vercel** with direct GitHub integration.
 
 
-## 🖥️ **Other Projects**
+## 🖥️ **My Projects**
 
 Here are some other projects I’ve contributed to during my academic and professional journey:
 
   🔹 [**Financen_Lab**](https://sim.financenlab.com/) – *Front-end developer* for a financial simulator funded by the EU and paired with other       universities around EU.  
   🔹 [**DietinG_Lab**](https://virtual-patient.edietinglab.eu/) – *Front-end developer* for a nutritional simulator focused on healthcare.  
   🔹 [**Multi Lingual Scientific Journals (MLS Journals)**](https://www.mlsjournals.com/) – *Back-end developer* for a scientific journal             platform.  
-  🔹 [**RooMe**](https://github.com/Dmoga31/TFG_DiegoMorales_RooMe.git) – University Thesis - Web application to coordinate housing rentals for       university students in Santander, Cantabria.   
   🔹 **Triton (Repsol S.A.)** – *Developer* for a program supporting trading operations of physical goods, derivatives, and financial market         contracts (internship at NTT Data).  
 
+  ### Repos
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=diegoMorales31&repo=Dmoga31%2FTFG_DiegoMorales_RooMe&show_owner=true&description_lines_count=1&disable_animations=false&theme=dark_github_repocard)](https://github.com/Dmoga31/TFG_DiegoMorales_RooMe)
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=diegoMorales31&repo=diegoMorales31%2FKhronos-demo&show_owner=true&description_lines_count=1&theme=dark_github_repocard)](https://github.com/diegoMorales31/Khronos-demo)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=diegoMorales31&repo=diegoMorales31%2Fkhronos-demo-front&show_owner=true&description_lines_count=1&disable_animations=false&theme=dark_github_repocard)](https://github.com/diegoMorales31/khronos-demo-front)
 
-✨ More personal and open-source projects will be published soon here on my GitHub!
+✨ More personal projects will be published soon here on my GitHub!
