@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="https://github.com/diegoMorales31/diegoMorales31/blob/main/diegoMorales31.png" alt="Banner of a developer sitting in front of a desk" width="420" />
+  <img src="diegoMorales31.png" alt="Banner of a developer sitting in front of a desk" width="20" />
 </p>
 
 <h1 align="center">Diego Morales</h1>
+<img src="https://komarev.com/ghpvc/?username=diegoMorales31&color=E63946&style=for-the-badge" alt="Profile views" />
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&pause=1000&color=E63946&center=true&vCenter=true&width=435&lines=Welcome+to+my+github+profile!!!" alt="Welcome to my github profile!!!" /></a>
 </p>
 
 <p align="center">
-  <a href="mailto:dmorgal31@gmail.com" title="Email me!"><img src="https://img.shields.io/badge/Gmail-E63946?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/diego-javier-morales-galindo-a67652379" title="Connect on LinkedIn!"><img src="https://img.shields.io/badge/LinkedIn-E63946?style=for-the-badge" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=diegoMorales31&color=E63946&style=for-the-badge" alt="Profile views" />
+  <a href="mailto:dmorgal31@gmail.com" title="Email me!"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/diego-javier-morales-galindo-a67652379" title="Connect on LinkedIn!"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
