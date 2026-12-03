@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="diegoMorales31.png" alt="Banner of a developer sitting in front of a desk" width="20" />
+  <img src="https://github.com/diegoMorales31/diegoMorales31/blob/main/diegoMorales31.png" alt="Banner of a developer sitting in front of a desk" width="720" />
 </p>
 
 <h1 align="center">Diego Morales</h1>
