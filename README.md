@@ -239,27 +239,64 @@ Khronos is built around the real rules of hospitality work. The service day does
 
 ## Sistema Gesto Plagas
 
-My previous featured project is called **Sistema Gesto Plagas**, it is an **advanced report management system for pest control company "Gesto Plagas" in Guatemala City**, developed with **Next.js 15, Tailwind CSS 4, and Supabase**.
-The platform allows technicians to **manage accounts, generate dynamic PDF reports, handle catalogs of pests/areas/traps, and visualize statistics**, all within a fast and modern interface.
+My previous featured project is **Sistema Gesto Plagas**, a **service report system for the pest control company "Gesto Plagas" in Guatemala City**, built with **Next.js 15, React 19, TypeScript, Tailwind CSS 4 and Supabase**.
+Technicians fill in the service report on site, collect the client's signature, generate the PDF and email it from the same app.
 
-### 📊 Dashboard
+### 📋 Service reports
 <div align="center">
-<img width="600" alt="Dashboard" src="https://github.com/user-attachments/assets/db4c7678-5e21-43f7-858c-8c7ff5e29feb" />
-  <p align="center">Main view after login showing a summary of metrics and quick access to key sections.</p>
+  <img width="600" alt="Gesto Plagas service reports list" src="assets/gestoplagas/dashboard.png" />
+  <p align="center">All service reports, searchable and sortable by establishment, technician or date.</p>
   <br>
 </div>
+
+<details>
+<summary><b>More screenshots</b></summary>
+<br>
+
+### 📝 Guided report form
+<div align="center">
+  <img width="600" alt="Gesto Plagas report form, traps section" src="assets/gestoplagas/formulario.png" />
+  <p align="center">Nine numbered sections that are ticked off as they are completed. Trap quantities come from the client's data, and each trap gets its location and status.</p>
+  <br>
+</div>
+
+### 👀 Report preview
+<div align="center">
+  <img width="480" alt="Gesto Plagas report preview" src="assets/gestoplagas/vista-previa.png" />
+  <p align="center">The report as the client will receive it, with trap charts, risk level and both signatures, ready to save as PDF and send by email.</p>
+  <br>
+</div>
+
+### ⚙️ Administration
+<div align="center">
+  <img width="600" alt="Gesto Plagas client catalog" src="assets/gestoplagas/administracion.png" />
+  <p align="center">Admins manage users, signatures, clients, pests, areas, actions, traps and products.</p>
+  <br>
+</div>
+
+### 📱 On the phone
+<div align="center">
+  <img width="220" alt="Gesto Plagas report list on a phone" src="assets/gestoplagas/movil-dashboard.png" />
+  <img width="220" alt="Gesto Plagas report form on a phone" src="assets/gestoplagas/movil-formulario.png" />
+  <p align="center">The whole flow works on a phone, where technicians fill in reports on site.</p>
+  <br>
+</div>
+
+<p align="center"><sub>Screenshots use sample data.</sub></p>
+
+</details>
 
 <details>
 <summary><b>Main features</b></summary>
 <br>
 
-* 🔑 **Secure authentication** with JWT, bcrypt and role system (admin, technician).
-* 🖥️ **Admin panel** for managing users, areas, pests, and traps.
-* 📄 **PDF report generation with digital signatures**.
-* 📊 **Interactive charts and statistics** with Recharts.
-* 🗄️ **Catalog management** (pests, areas, traps).
-* 📱 **Modern and responsive interface** with Tailwind CSS 4.
-* 🔒 **Robust security**: RLS in Supabase, input sanitization.
+* 📝 **Guided report** in nine sections, on desktop and phone.
+* 🪤 **Traps** with location and status; quantities come from each client's data.
+* ⚠️ **Risk level, recommendations with photos, products and treated areas.**
+* ✍️ **Client and technician signatures** drawn on screen.
+* 📄 **PDF with charts**, stored online and sent by email with Resend.
+* 🗄️ **Admin catalogs** for users, clients, pests, areas, actions, traps and products.
+* 🔒 **Roles** (technician, admin), JWT in an httpOnly cookie and bcrypt passwords.
 
 </details>
 
@@ -267,76 +304,18 @@ The platform allows technicians to **manage accounts, generate dynamic PDF repor
 <summary><b>Technologies used</b></summary>
 <br>
 
-* **Frontend**: Next.js 15, React 19, TypeScript
-* **Styling**: Tailwind CSS 4, Radix UI
-* **Backend / DB**: Supabase (PostgreSQL, Storage)
-* **PDF**: jsPDF
-* **Charts**: Recharts
-* **Icons**: Lucide React
-
-</details>
-
-<details>
-<summary><b>More screenshots and reports</b></summary>
-<br>
-
-### 🔑 Login
-<div align="center">
-<img width="320" alt="Login" src="https://github.com/user-attachments/assets/8507cbfe-3bb6-4de0-aa09-c436dda22584" />
-     <p align="center">Login screen where users enter their credentials to access the application.</p>
-    <br>
-</div>
-
-### 📝 Report
-<div align="center">
-<img width="420" alt="InformacionPrincipal" src="https://github.com/user-attachments/assets/6ba4e9f4-be94-41c6-a1a8-08740d7ce3b6" />
-    <p align="center">
-      Detailed report generation screen with full information from available records.
-    </p>
-      <br>
-    <p align="center">
-      The technician selects the establishment being serviced; the database fetches related information (address and manager) and populates the fields. The system recognizes the technician and automatically inserts their name.
-    </p>
-    <br>
-</div>
-
-<div align="center">
-<img width="320" alt="ProductosUtilizados" src="https://github.com/user-attachments/assets/5de825b5-3716-4461-bfba-c2c7785c74cd"/>
-    <p align="center">
-      The technician selects the product used, and related data is auto-filled. The technician chooses the pest category, application method, and usage. Zones where the product was applied are marked. Multiple products can be added as needed.
-    </p>
-    <br>
-</div>
-
-<div align="center">
-<img width="260" alt="Trampas" src="https://github.com/user-attachments/assets/aaf2639b-2057-4dbe-850d-118be318f2f9" />
-    <p align="center">
-      The technician can select trap types and quantities used and mark if traps caught pests or were obstructed. A general data chart displays totals. Each trap and overall information are charted in the report.
-    </p>
-    <br>
-</div>
-
-<div align="center">
-<img width="600" alt="Firmas" src="https://github.com/user-attachments/assets/78a543a8-6e0c-4448-8fce-2e89394bf670" />
-    <p align="center">
-      Clients can digitally sign at the end of the report. The technician's signature is pre-stored and automatically appears in each report to avoid inconsistencies.
-    </p>
-    <br>
-</div>
-
-### 👀 Preview
-<div align="center">
-<img width="260" alt="VistaPrevia" src="https://github.com/user-attachments/assets/11a0ca10-df38-4684-b028-9d8a534c0f9b" />
-    <p align="center">Preview of reports before sending or exporting.</p>
-    <br>
-</div>
-
-### 📤 Report Sending Panel
-<div align="center">
-<img width="600" alt="PanelDeEnvioReporte" src="https://github.com/user-attachments/assets/2cd69c85-b773-4e08-b9bd-0523840c0ffa"/>
-    <p align="center">Interface to send generated reports to recipients. The "Resend" tool is used for email delivery.</p>
-    <br>
-</div>
+| Area | Technology |
+|---|---|
+| Framework | Next.js 15.5 (App Router) |
+| UI | React 19.1, Tailwind CSS 4.1, Radix UI, lucide-react |
+| Language | TypeScript 5.9 |
+| Database & files | Supabase (PostgreSQL, Storage) |
+| Auth | JWT in httpOnly cookie, bcrypt |
+| Validation | Zod 4 |
+| PDF | jsPDF 4 |
+| Email | Resend |
+| Quality | Vitest, ESLint 9 |
+| Deploy | Vercel |
 
 </details>
 
