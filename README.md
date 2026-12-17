@@ -18,6 +18,7 @@
   <a href="#education">Education</a> ·
   <a href="#languages-and-tools">Skills</a> ·
   <a href="#khronos">Khronos</a> ·
+  <a href="#mipisto">MiPisto</a> ·
   <a href="#sistema-gesto-plagas">Gesto Plagas</a> ·
   <a href="#my-projects">Projects</a>
 </p>
@@ -118,6 +119,10 @@ I’ve worked with technologies such as **JavaScript (Vue.js & React), C# (.NET)
 ---
 
 ## Khronos
+
+<p align="center">
+  <img width="96" alt="Khronos logo" src="assets/khronos/logo.png" />
+</p>
 
 **Khronos** is a web app for running small hospitality venues such as restaurants, bars, hotels and event halls. It covers staff scheduling, time tracking and day-to-day business. It replaces the usual mix of spreadsheets, WhatsApp messages and paper sign-in sheets.
 
@@ -234,6 +239,80 @@ The installable React PWA is served by Cloudflare Workers and calls the Spring B
 ### What makes it different
 
 Khronos is built around the real rules of hospitality work. The service day doesn't end at midnight, a person can't be in two places at once, and you can't put someone on an event when they aren't working. The app enforces these rules itself. Owners get one place for staff, hours, cash and stock, and workers just open the app on their phone to see where they need to be.
+
+---
+
+## MiPisto
+
+<p align="center">
+  <img width="96" alt="MiPisto logo" src="assets/mipisto/logo.png" />
+</p>
+
+**MiPisto** is a personal spending tracker. It imports my bank transactions automatically, sorts them into categories (Groceries, Food, Subscriptions, Services, Transport…) and shows where the money goes each month, with a budget and savings plans on top.
+
+### Tech stack
+
+- **Backend:** **Java 25 and Spring Boot 4**, with Spring Data JPA, Spring Security and **PostgreSQL**. **Flyway** handles migrations, and Postgres runs in **Docker** (Spring Boot Docker Compose support).
+- **Frontend:** **React 19 and TypeScript**, built with **Vite**, styled with **Tailwind CSS 4 and shadcn/ui**, with **Chart.js** charts and **TanStack Query**. The React app is built into the Spring Boot jar, so one server delivers both the pages and the API. It installs on a phone's home screen.
+- **Bank data:** **Enable Banking**, a licensed PSD2 provider. MiPisto never sees the bank password. Syncs run when the app opens, on demand, and twice a day in the background.
+- **Security:** sign-in with BCrypt-hashed passwords, CSRF protection and "remember me" sessions. The server only accepts connections from the local machine, because it holds real bank data.
+- **Quality:** JUnit tests on an in-memory H2 database, plus **Vitest** for the frontend.
+
+### 📊 Overview
+<div align="center">
+  <img width="600" alt="MiPisto overview" src="assets/mipisto/overview.png" />
+  <p align="center">Money in and out, spending per category, the last six months, and the latest transactions.</p>
+  <br>
+</div>
+
+<details>
+<summary><b>More screenshots</b></summary>
+<br>
+
+### 🧾 Transactions
+<div align="center">
+  <img width="600" alt="MiPisto transactions" src="assets/mipisto/transactions.png" />
+  <p align="center">Every bank transaction gets a category automatically. Change one, and MiPisto remembers it for similar transactions.</p>
+  <br>
+</div>
+
+### 👛 My budget
+<div align="center">
+  <img width="600" alt="MiPisto budget" src="assets/mipisto/budget.png" />
+  <p align="center">Expected income, fixed expenses and limits per category, compared with what has actually been spent this month.</p>
+  <br>
+</div>
+
+### 🐷 My plans
+<div align="center">
+  <img width="600" alt="MiPisto savings plans" src="assets/mipisto/plans.png" />
+  <p align="center">Savings goals with their progress and how much to set aside each month to reach them on time.</p>
+  <br>
+</div>
+
+### 📱 On the phone
+<div align="center">
+  <img width="180" alt="MiPisto overview on a phone" src="assets/mipisto/movil-overview.png" />
+  <img width="180" alt="MiPisto transactions on a phone" src="assets/mipisto/movil-transactions.png" />
+  <img width="180" alt="MiPisto budget on a phone" src="assets/mipisto/movil-budget.png" />
+  <p align="center">The same app on a phone, with a bottom navigation bar.</p>
+  <br>
+</div>
+
+<p align="center"><sub>Screenshots use sample data.</sub></p>
+
+</details>
+
+<details>
+<summary><b>How categorization works</b></summary>
+<br>
+
+- Rules map a **keyword** to a category. Text is compared in upper case, without accents, and without tokens that contain digits (card numbers, dates, references).
+- Keywords only match whole words. My own rules win over the built-in ones, then longer keywords win (`UBER EATS` → Food beats `UBER` → Transport).
+- Changing a transaction's category creates a rule from its merchant and applies it again to every transaction that hasn't been set by hand.
+- `Income` and `Transfers` don't count as spending.
+
+</details>
 
 ---
 
