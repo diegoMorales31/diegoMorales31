@@ -117,6 +117,7 @@ I’ve worked with technologies such as **JavaScript (Vue.js & React), C# (.NET)
 </div>
 
 ---
+# My personal projects
 
 ## Khronos
 
@@ -422,7 +423,7 @@ Here are some other projects I’ve contributed to during my academic and profes
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=diegoMorales31&repo=Dmoga31%2FTFG_DiegoMorales_RooMe&show_owner=true&description_lines_count=1&disable_animations=false&theme=dark_github_repocard)](https://github.com/Dmoga31/TFG_DiegoMorales_RooMe)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=diegoMorales31&repo=diegoMorales31%2FKhronos-demo&show_owner=true&description_lines_count=1&theme=dark_github_repocard)](https://github.com/diegoMorales31/Khronos-demo)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=diegoMorales31&repo=diegoMorales31%2Fkhronos-demo-front&show_owner=true&description_lines_count=1&disable_animations=false&theme=dark_github_repocard)](https://github.com/diegoMorales31/khronos-demo-front)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=diegoMorales31&repo=diegoMorales31%2FmiPisto&show_owner=true&description_lines_count=2&disable_animations=false&theme=dark_github_repocard)](https://github.com/diegoMorales31/miPisto)
 </div>
 
 ✨ More personal projects will be published soon here on my GitHub!
