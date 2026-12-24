@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="#about-me">About</a> ·
-  <a href="#experience">Experience</a> ·
+  <a href="https://diego-world.dmorgal31.workers.dev/">Interactive CV</a> ·
   <a href="#education">Education</a> ·
   <a href="#languages-and-tools">Skills</a> ·
   <a href="#khronos">Khronos</a> ·
@@ -27,41 +27,15 @@
 
 ## About me
 
-My name is **Diego Morales**, I hold a degree in **Software Engineering** from the European University of the Atlantic, where I received a merit-based scholarship and contributed to **European-level projects**.
+I'm **Diego Morales**, a **software engineer** based in Santander, Spain, focused on back-end development. I hold a degree in **Software Engineering** from the European University of the Atlantic, where I received a 50% academic merit scholarship and worked on **EU-funded projects**.
 
-I’ve worked with technologies such as **JavaScript (Vue.js & React), C# (.NET) and Spring Boot**, and I also have experience in **front-end development, and back-end systems**.
+I specialize in **Java and Spring Boot**. I built and run [**Khronos**](#khronos), a management platform for hospitality venues that is in production, and I developed REST APIs with **Spring Boot and JPA** during my internship at Soincon, where I also learned how to use **RabbitMQ and Docker**.
 
-🌍 I am fluent in **English** and have a basic knowledge of **German**, which allows me to collaborate in multicultural environments.
+I have also worked with **C# (.NET) and SQL Server** on an enterprise application at NTT Data, and with **React, Next.js and TypeScript** on the front end. As a freelancer, I launched a [service report system](#sistema-gesto-plagas) that has sent **more than 900 reports**.
 
-⚡ I consider myself a responsible and adaptable person, always eager to **learn independently**, face new challenges, and grow personally and professionally. I value teamwork and believe in contributing positively to every project I take part in.
+🎮 **See my experience in my [interactive CV](https://diego-world.dmorgal31.workers.dev/)**
 
-**Languages:** Spanish (native) · English (fluent) · German (basic)
-
-## Experience
-
-### Backend Developer · Soincon
-<sub>Jan 2026 – May 2026 · Guarnizo, Spain</sub>
-
-- Developed enterprise applications with **Java, Spring Boot and Maven**, using REST services and SOLID principles.
-- Designed REST APIs with **JPA** in a Controller, Service and Repository architecture, with **MySQL** persistence.
-- Built a customer management API with CRUD operations, business rule validation, authentication and authorization.
-
-### Full-Stack Developer · Gesto Plagas
-<sub>Aug 2025 – Nov 2025 · Guatemala City, Guatemala</sub>
-
-- Developed a report management system with role-based access control and signed PDF reports, using **Next.js 15, React 19, TypeScript and Supabase**.
-
-### Backend Developer · NTT Data
-<sub>Mar 2025 – Jul 2025 · Santander, Spain</sub>
-
-- Took part in the development and maintenance of **Tritón**, a corporate **.NET** application for Repsol.
-- Wrote **Microsoft SQL Server** queries for data management, analysis and validation.
-
-### Robotics Engineer · Maflow Spain S.A.
-<sub>Oct 2024 – Feb 2025 · Guarnizo, Spain</sub>
-
-- Automated the ordering of parts from suppliers with **PowerApps and Power Automate**.
-- Worked with **PLC programming** for automated stations, and implemented cameras with motion sensors for real-time monitoring.
+**Languages:** Spanish (native) · English (advanced) · German (B2)
 
 ## Education
 
