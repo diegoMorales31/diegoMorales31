@@ -15,7 +15,6 @@
 <p align="center">
   <a href="#about-me">About</a> ·
   <a href="https://diego-world.dmorgal31.workers.dev/">Interactive CV</a> ·
-  <a href="#education">Education</a> ·
   <a href="#languages-and-tools">Skills</a> ·
   <a href="#khronos">Khronos</a> ·
   <a href="#mipisto">MiPisto</a> ·
@@ -25,30 +24,24 @@
 
 ---
 
+## 🎮 Interactive CV
+
+<div align="center">
+  <p><b>Explore my experience by walking around a pixel island.</b><br>See where I have worked, what I have built and what I love, in English, Spanish or German.</p>
+  <a href="https://diego-world.dmorgal31.workers.dev/"><img height="44" src="https://img.shields.io/badge/%F0%9F%8E%AE_Play_my_interactive_CV-E63946?style=for-the-badge" alt="Play my interactive CV" /></a>
+</div>
+
+---
+
 ## About me
 
 I'm **Diego Morales**, a **software engineer** based in Santander, Spain, focused on back-end development. I hold a degree in **Software Engineering** from the European University of the Atlantic, where I received a 50% academic merit scholarship and worked on **EU-funded projects**.
 
-I specialize in **Java and Spring Boot**. I built and run [**Khronos**](#khronos), a management platform for hospitality venues that is in production, and I developed REST APIs with **Spring Boot and JPA** during my internship at Soincon, where I also learned how to use **RabbitMQ and Docker**.
+I specialize in **Java and Spring Boot**. I built and run [**Khronos**](#khronos), a management platform for hospitality venues that is in production, and [**MiPisto**](#mipisto), a personal spending tracker, both with a Spring Boot back end. I also developed REST APIs with **Spring Boot and JPA** during my internship at Soincon, where I learned how to use **RabbitMQ and Docker**.
 
-I have also worked with **C# (.NET) and SQL Server** on an enterprise application at NTT Data, and with **React, Next.js and TypeScript** on the front end. As a freelancer, I launched a [service report system](#sistema-gesto-plagas) that has sent **more than 900 reports**.
+I have also worked with **C# (.NET) and SQL Server** on an enterprise application at NTT Data. As a freelancer, I used **React, Next.js and TypeScript** to build and launch a [service report system](#sistema-gesto-plagas) that has sent **more than 900 reports**.
 
-🎮 **See my experience in my [interactive CV](https://diego-world.dmorgal31.workers.dev/)**
-
-**Languages:** Spanish (native) · English (advanced) · German (B2)
-
-## Education
-
-### Software Engineer · European University of the Atlantic
-<sub>Sep 2021 – Jun 2025 · Santander, Spain</sub>
-
-- Received a 50% scholarship, joined FUNIBER and participated in European Union-funded projects.
-- Bachelor's thesis: [**RooMe**](https://github.com/Dmoga31/TFG_DiegoMorales_RooMe), an app to help university students find rental accommodation and flatmates with similar interests.
-
-### Corporate Network Administration Course · CEINMARK
-<sub>Dec 2025 – Mar 2026 · Santander, Spain</sub>
-
-- Network infrastructure, server administration, network services (DNS, DHCP and Active Directory), cybersecurity, virtualization and troubleshooting.
+**Languages:** Spanish (native) · English (C1) · German (B2)
 
 ## Languages and Tools
 
@@ -92,6 +85,79 @@ I have also worked with **C# (.NET) and SQL Server** on an enterprise applicatio
 
 ---
 # My personal projects
+
+## MiPisto
+
+<p align="center">
+  <img width="96" alt="MiPisto logo" src="assets/mipisto/logo.png" />
+</p>
+
+**MiPisto** is a personal spending tracker. It imports my bank transactions automatically, sorts them into categories (Groceries, Food, Subscriptions, Services, Transport…) and shows where the money goes each month, with a budget and savings plans on top.
+
+### Tech stack
+
+- **Backend:** **Java 25 and Spring Boot 4**, with Spring Data JPA, Spring Security and **PostgreSQL**. **Flyway** handles migrations, and Postgres runs in **Docker** (Spring Boot Docker Compose support).
+- **Frontend:** **React 19 and TypeScript**, built with **Vite**, styled with **Tailwind CSS 4 and shadcn/ui**, with **Chart.js** charts and **TanStack Query**. The React app is built into the Spring Boot jar, so one server delivers both the pages and the API. It installs on a phone's home screen.
+- **Bank data:** **Enable Banking**, a licensed PSD2 provider. MiPisto never sees the bank password. Syncs run when the app opens, on demand, and twice a day in the background.
+- **Security:** sign-in with BCrypt-hashed passwords, CSRF protection and "remember me" sessions. The server only accepts connections from the local machine, because it holds real bank data.
+- **Quality:** JUnit tests on an in-memory H2 database, plus **Vitest** for the frontend.
+
+### 📊 Overview
+<div align="center">
+  <img width="600" alt="MiPisto overview" src="assets/mipisto/overview.png" />
+  <p align="center">Money in and out, spending per category, the last six months, and the latest transactions.</p>
+  <br>
+</div>
+
+<details>
+<summary><b>More screenshots</b></summary>
+<br>
+
+### 🧾 Transactions
+<div align="center">
+  <img width="600" alt="MiPisto transactions" src="assets/mipisto/transactions.png" />
+  <p align="center">Every bank transaction gets a category automatically. Change one, and MiPisto remembers it for similar transactions.</p>
+  <br>
+</div>
+
+### 👛 My budget
+<div align="center">
+  <img width="600" alt="MiPisto budget" src="assets/mipisto/budget.png" />
+  <p align="center">Expected income, fixed expenses and limits per category, compared with what has actually been spent this month.</p>
+  <br>
+</div>
+
+### 🐷 My plans
+<div align="center">
+  <img width="600" alt="MiPisto savings plans" src="assets/mipisto/plans.png" />
+  <p align="center">Savings goals with their progress and how much to set aside each month to reach them on time.</p>
+  <br>
+</div>
+
+### 📱 On the phone
+<div align="center">
+  <img width="180" alt="MiPisto overview on a phone" src="assets/mipisto/movil-overview.png" />
+  <img width="180" alt="MiPisto transactions on a phone" src="assets/mipisto/movil-transactions.png" />
+  <img width="180" alt="MiPisto budget on a phone" src="assets/mipisto/movil-budget.png" />
+  <p align="center">The same app on a phone, with a bottom navigation bar.</p>
+  <br>
+</div>
+
+<p align="center"><sub>Screenshots use sample data.</sub></p>
+
+</details>
+
+<details>
+<summary><b>How categorization works</b></summary>
+<br>
+
+- Rules map a **keyword** to a category. Text is compared in upper case, without accents, and without tokens that contain digits (card numbers, dates, references).
+- Keywords only match whole words. My own rules win over the built-in ones, then longer keywords win (`UBER EATS` → Food beats `UBER` → Transport).
+- Changing a transaction's category creates a rule from its merchant and applies it again to every transaction that hasn't been set by hand.
+- `Income` and `Transfers` don't count as spending.
+
+</details>
+
 
 ## Khronos
 
@@ -214,80 +280,6 @@ The installable React PWA is served by Cloudflare Workers and calls the Spring B
 ### What makes it different
 
 Khronos is built around the real rules of hospitality work. The service day doesn't end at midnight, a person can't be in two places at once, and you can't put someone on an event when they aren't working. The app enforces these rules itself. Owners get one place for staff, hours, cash and stock, and workers just open the app on their phone to see where they need to be.
-
----
-
-## MiPisto
-
-<p align="center">
-  <img width="96" alt="MiPisto logo" src="assets/mipisto/logo.png" />
-</p>
-
-**MiPisto** is a personal spending tracker. It imports my bank transactions automatically, sorts them into categories (Groceries, Food, Subscriptions, Services, Transport…) and shows where the money goes each month, with a budget and savings plans on top.
-
-### Tech stack
-
-- **Backend:** **Java 25 and Spring Boot 4**, with Spring Data JPA, Spring Security and **PostgreSQL**. **Flyway** handles migrations, and Postgres runs in **Docker** (Spring Boot Docker Compose support).
-- **Frontend:** **React 19 and TypeScript**, built with **Vite**, styled with **Tailwind CSS 4 and shadcn/ui**, with **Chart.js** charts and **TanStack Query**. The React app is built into the Spring Boot jar, so one server delivers both the pages and the API. It installs on a phone's home screen.
-- **Bank data:** **Enable Banking**, a licensed PSD2 provider. MiPisto never sees the bank password. Syncs run when the app opens, on demand, and twice a day in the background.
-- **Security:** sign-in with BCrypt-hashed passwords, CSRF protection and "remember me" sessions. The server only accepts connections from the local machine, because it holds real bank data.
-- **Quality:** JUnit tests on an in-memory H2 database, plus **Vitest** for the frontend.
-
-### 📊 Overview
-<div align="center">
-  <img width="600" alt="MiPisto overview" src="assets/mipisto/overview.png" />
-  <p align="center">Money in and out, spending per category, the last six months, and the latest transactions.</p>
-  <br>
-</div>
-
-<details>
-<summary><b>More screenshots</b></summary>
-<br>
-
-### 🧾 Transactions
-<div align="center">
-  <img width="600" alt="MiPisto transactions" src="assets/mipisto/transactions.png" />
-  <p align="center">Every bank transaction gets a category automatically. Change one, and MiPisto remembers it for similar transactions.</p>
-  <br>
-</div>
-
-### 👛 My budget
-<div align="center">
-  <img width="600" alt="MiPisto budget" src="assets/mipisto/budget.png" />
-  <p align="center">Expected income, fixed expenses and limits per category, compared with what has actually been spent this month.</p>
-  <br>
-</div>
-
-### 🐷 My plans
-<div align="center">
-  <img width="600" alt="MiPisto savings plans" src="assets/mipisto/plans.png" />
-  <p align="center">Savings goals with their progress and how much to set aside each month to reach them on time.</p>
-  <br>
-</div>
-
-### 📱 On the phone
-<div align="center">
-  <img width="180" alt="MiPisto overview on a phone" src="assets/mipisto/movil-overview.png" />
-  <img width="180" alt="MiPisto transactions on a phone" src="assets/mipisto/movil-transactions.png" />
-  <img width="180" alt="MiPisto budget on a phone" src="assets/mipisto/movil-budget.png" />
-  <p align="center">The same app on a phone, with a bottom navigation bar.</p>
-  <br>
-</div>
-
-<p align="center"><sub>Screenshots use sample data.</sub></p>
-
-</details>
-
-<details>
-<summary><b>How categorization works</b></summary>
-<br>
-
-- Rules map a **keyword** to a category. Text is compared in upper case, without accents, and without tokens that contain digits (card numbers, dates, references).
-- Keywords only match whole words. My own rules win over the built-in ones, then longer keywords win (`UBER EATS` → Food beats `UBER` → Transport).
-- Changing a transaction's category creates a rule from its merchant and applies it again to every transaction that hasn't been set by hand.
-- `Income` and `Transfers` don't count as spending.
-
-</details>
 
 ---
 
